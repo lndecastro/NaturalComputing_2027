@@ -1,0 +1,50 @@
+# Table of contents: the ORDER of parts and pages lives here, not in filenames.
+format: jb-book
+root: intro
+parts:
+  - caption: Start Here
+    chapters:
+      - file: start/using_this_book
+      - file: start/running_notebooks
+      - file: start/schedule
+  - caption: "Part I. Foundations of Natural Computing"
+    chapters:
+      - file: part1_foundations/foundations
+      - file: notebooks/NB01_foundations
+  - caption: "Part II. Neurocomputing"
+    chapters:
+      - file: part2_neural/neurocomputing
+      - file: notebooks/NB02_neural_networks
+  - caption: "Part III. Evolutionary Computing"
+    chapters:
+      - file: part3_evolutionary/evolutionary
+      - file: notebooks/NB03_evolutionary_algorithms
+  - caption: "Part IV. Swarm Intelligence"
+    chapters:
+      - file: part4_swarm/swarm
+      - file: notebooks/NB04_swarm_algorithms
+  - caption: "Part V. Immunocomputing"
+    chapters:
+      - file: part5_immune/immunocomputing
+      - file: notebooks/NB05_immune_algorithms
+  - caption: "Part VI. Quantum Computing"
+    chapters:
+      - file: part6_quantum/quantum
+      - file: notebooks/NB06_quantum_algorithms
+  - caption: "Part VII. Working with AI in Research"
+    chapters:
+      - file: part7_ai/working_with_ai
+      - file: part7_ai/frontiers
+      - file: notebooks/NB07_genai_natural_computing
+  - caption: "Part VIII. Research Project"
+    chapters:
+      - file: part8_project/project_guide
+      - file: part8_project/milestones_rubrics
+      - file: part8_project/experimental_design
+      - file: notebooks/NB08_benchmarking_statistics
+      - file: part8_project/paper_templates
+      - file: part8_project/peer_review
+  - caption: "Resources"
+    chapters:
+      - file: resources/notebook_index
+      - file: resources/glossary

@@ -1,0 +1,51 @@
+# Natural Computing 2027: CAI 6930 Advanced Topics in Natural Computing
+# Jupyter Book 1.x configuration. Learn more: https://jupyterbook.org/customize/config.html
+
+title: "Natural Computing 2027"
+author: "Leandro de Castro, Ph.D."
+copyright: "2027"
+logo: dendritic_logo.png
+exclude_patterns: [_build, "**.ipynb_checkpoints", README.md]
+only_build_toc_files: true
+
+# Notebooks are stored without outputs and are meant to run in Google Colab.
+execute:
+  execute_notebooks: "off"
+
+parse:
+  myst_enable_extensions:
+    - colon_fence
+    - deflist
+    - dollarmath
+    - amsmath
+    - linkify
+    - substitution
+    - tasklist
+  myst_heading_anchors: 3
+
+latex:
+  latex_documents:
+    targetname: NaturalComputing_2027.tex
+
+repository:
+  url: https://github.com/lndecastro/NaturalComputing_2027
+  path_to_book: book
+  branch: main
+
+launch_buttons:
+  colab_url: "https://colab.research.google.com"
+  notebook_interface: "classic"
+
+html:
+  use_repository_button: true
+  use_issues_button: true
+  use_edit_page_button: false
+  home_page_in_navbar: true
+  extra_footer: |
+    <p>CAI 6930 Advanced Topics in Natural Computing · Florida Gulf Coast University</p>
+    <p>The conceptual basis of this course is L. N. de Castro, <em>Fundamentals of Natural Computing: Basic Concepts, Algorithms, and Applications</em>, Chapman &amp; Hall/CRC, 2006. This site does not reproduce the book's text, figures, or exercises.</p>
+
+sphinx:
+  config:
+    html_show_copyright: true
+    suppress_warnings: ["myst.header"]
